@@ -6,10 +6,9 @@ My interests include **data science, software development, and data-driven econo
 
 A few things I've built:
 
+- [BillShock Desk](https://github.com/Norasco25/BillShock_Desk) — helps households respond to utility shutoff notices in English or Spanish, with staff reviewing every case before anything is sent
 - [Income Inequality and Social Mobility](https://github.com/Norasco25/income-inequality-social-mobility) — a pseudo-panel from ~1.9M ACS survey records across 8 states, asking how strongly a birth cohort's income position persists over time
 - [NYC Rental Market Scraping Analysis](https://github.com/Norasco25/yc-rental-market-scraping-analysis) — 1,002 cleaned rental listings I scraped myself, and what they say about paying for the home vs. the address
-- [BillShock Desk](https://github.com/Norasco25/BillShock_Desk) — helps households respond to utility shutoff notices in English or Spanish, with staff reviewing every case before anything is sent
-- [MyWebsite](https://github.com/Norasco25/MyWebsite) — my personal website
 
 Outside of class, I co-founded ForYouth Initiative, which trains young people in entrepreneurship and creative skills.
 
