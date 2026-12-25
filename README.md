@@ -1,6 +1,6 @@
 # Hi, I'm Norasco Twizeyimana 👋
 
-**International student from Rwanda 🇷🇼, studying Finance & Computer Science at Berea College (Class of 2030) in Kentucky.**
+**International student from Rwanda 🇷🇼, studying Quantitative Economics & Computer Science at Berea College (Class of 2030) in Kentucky.**
 
 Living between two economies changed the questions I ask. Back home, income inequality has been falling; here in the US, it's been rising. I build data projects to understand why — and tools that make economic information easier for real people to use.
 
